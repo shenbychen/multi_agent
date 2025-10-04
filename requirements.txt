@@ -1,0 +1,7 @@
+zhipuai
+python-dotenv
+streamlit
+zhipuai
+numpy
+faiss-cpu
+pdfplumber
